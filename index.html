@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="index.css"></link>
+</head>
+<body>
+    <div class="container">
+        <div class="team">
+            <h3 id="home-team">HOME</h3>
+            <div id="home-score">0</div>
+            <div class="controls">
+                <button data-team="home" data-points="1">+1</button>
+                <button data-team="home" data-points="2">+2</button>
+                <button data-team="home" data-points="3">+3</button>
+            </div>
+        </div>
+        <div class="team">
+            <h3 id="guest-team">GUEST</h3>
+            <div id="guest-score">0</div>
+            <div class="controls">
+                <button data-team="guest" data-points="1">+1</button>
+                <button data-team="guest" data-points="2">+2</button>
+                <button data-team="guest" data-points="3">+3</button>    
+            </div>
+        </div>
+    </div>
+    <button id="reset-btn">Reset</button>
+    <script src="index.js"></script>    
+</body>
+</html>
